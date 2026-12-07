@@ -614,7 +614,7 @@
   "block.tfmg.resistor.tooltip.summary": "Adds resistance to a network",
   "block.tfmg.resistor.tooltip.condition1": "When placed on a block within a group",
   "block.tfmg.resistor.tooltip.behaviour1": "Adds the resistors respective resistance (to see how to change its resistance look at the winding machines tooltip) to whatever electric group its target block is in",
-  "block.tfmg.fireclay.tooltip.summary": "Spawns in underground veins located in the overworld",
+  "block.tfmg.fireclay.tooltip.summary": "Spawns in striated layers underground, in the Overworld and the Nether",
   "item.tfmg.advanced_potato_cannon.tooltip.summary": "Launches _Napalm Potatoes_ at Enemies. Can be powered with _Air_ _Pressure_ from a _Backtank_",
   "item.tfmg.advanced_potato_cannon.tooltip.condition1": "When R-Clicked",
   "item.tfmg.advanced_potato_cannon.tooltip.behaviour1": "_Shoots_ a _Napalm Potato_ from your _Inventory_.",

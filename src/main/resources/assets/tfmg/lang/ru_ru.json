@@ -193,7 +193,7 @@
 	"block.tfmg.firebox.tooltip.condition1": "При заполнении сжиженным газом, бутаном, дизельным топливом, пропаном, лигроином или керосином с отводом углекислого газа",
 	"block.tfmg.firebox.tooltip.summary": "Нагревает механизмы при подаче топлива внутрь.",
 	"block.tfmg.fireclay": "Огнеупорная глина",
-	"block.tfmg.fireclay.tooltip.summary": "Генерируется в жилах под землёй в обычном мире.",
+	"block.tfmg.fireclay.tooltip.summary": "Генерируется в слоистых пластах под землёй, в обычном мире и в Незере.",
 	"block.tfmg.fireproof_brick_reinforcement": "Огнеупорное кирпичное укрепление",
 	"block.tfmg.fireproof_bricks": "Огнеупорные кирпичи",
 	"block.tfmg.fireproof_chemical_vat": "Огнеупорный химический реактор",

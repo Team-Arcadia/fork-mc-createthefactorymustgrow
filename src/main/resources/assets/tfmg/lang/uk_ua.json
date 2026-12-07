@@ -191,7 +191,7 @@
   "block.tfmg.firebox.tooltip.condition1": "Коли заповнена ЗНГ, бутаном, дизелем, пропаном, лігроїном або гасом, а вуглекислий газ викачується",
   "block.tfmg.firebox.tooltip.summary": "Нагріває механізми, коли подається паливо",
   "block.tfmg.fireclay": "Вогнетривка глина",
-  "block.tfmg.fireclay.tooltip.summary": "Зустрічається у підземних жилах, розташованих у Верхньому світі",
+  "block.tfmg.fireclay.tooltip.summary": "Зустрічається у шаруватих пластах під землею, у Верхньому світі та в Незері",
   "block.tfmg.fireproof_brick_reinforcement": "Вогнетривке цегляне зміцнення",
   "block.tfmg.fireproof_bricks": "Вогнетривка цегла",
   "block.tfmg.fireproof_chemical_vat": "Вогнетривкий хімічний резервуар",

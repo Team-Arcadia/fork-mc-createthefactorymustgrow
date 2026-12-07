@@ -204,7 +204,7 @@
   "block.tfmg.firebox.tooltip.condition1": "当注入液化石油气、丁烷、柴油、丙烷、石脑油或煤油，并抽出二氧化碳时",
   "block.tfmg.firebox.tooltip.summary": "注入燃料时加热机器",
   "block.tfmg.fireclay": "耐火黏土",
-  "block.tfmg.fireclay.tooltip.summary": "生成于主世界的地下矿脉中",
+  "block.tfmg.fireclay.tooltip.summary": "生成于主世界和下界的地下层状岩层中",
   "block.tfmg.fireproof_brick_reinforcement": "耐火砖固墙",
   "block.tfmg.fireproof_bricks": "耐火砖",
   "block.tfmg.fireproof_chemical_vat": "耐火化学反应釜",

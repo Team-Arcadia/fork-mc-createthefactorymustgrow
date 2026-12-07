@@ -675,7 +675,7 @@
 	"block.tfmg.compact_engine.tooltip.summary": "Nutzt Benzin um Drehbewegung zu produzieren",
 	"block.tfmg.compact_engine.condition1": "Wenn Benzin eingepumpt wird",
 	"block.tfmg.compact_engine.behaviour1": "Wird eine _Drehbewegung_ ausgeben, welche von der Stärke des eingegebenen _Redstone-Signals_ abhängig ist",
-	"block.tfmg.fireclay.tooltip.summary": "Wird in unterirdischen Mineraladern in der Overworld gefunden",
+	"block.tfmg.fireclay.tooltip.summary": "Wird in gestreiften Gesteinsschichten unter der Erde gefunden, in der Overworld und im Nether",
 	"block.tfmg.copper_cable_hub.tooltip.summary": "Kann mit Redstone ausgeschalten werden",
 	"block.tfmg.aluminium_cable_hub.tooltip.summary": "Kann mit Redstone ausgeschalten werden",
 	"block.tfmg.brass_cable_hub.tooltip.summary": "Kann mit Redstone ausgeschalten werden",

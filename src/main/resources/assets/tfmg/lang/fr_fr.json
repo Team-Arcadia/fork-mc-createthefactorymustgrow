@@ -190,7 +190,7 @@
   "block.tfmg.firebox.tooltip.condition1": "Lorsque rempli de GPL, butane, diesel, propane, naphta ou kérosène, et que le dioxyde de carbone est évacué",
   "block.tfmg.firebox.tooltip.summary": "Chauffe les machines lorsque le carburant est pompé à l'intérieur",
   "block.tfmg.fireclay": "Argile réfractaire",
-  "block.tfmg.fireclay.tooltip.summary": "Apparaît dans des veines souterraines situées dans le monde principal",
+  "block.tfmg.fireclay.tooltip.summary": "Apparaît dans les couches striées souterraines, dans l'Overworld et le Nether",
   "block.tfmg.fireproof_brick_reinforcement": "Renfort en briques réfractaires",
   "block.tfmg.fireproof_bricks": "Briques réfractaires",
   "block.tfmg.fireproof_chemical_vat": "Cuve chimique réfractaire",

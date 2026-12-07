@@ -282,7 +282,7 @@
   "block.tfmg.firebox.tooltip.condition1": "When filled with lpg, butane, diesel, propane, naphta or kerosene with carbon dioxide being pumped out",
   "block.tfmg.firebox.tooltip.summary": "Heats machinery when fuel is pumped inside",
   "block.tfmg.fireclay": "Fireclay",
-  "block.tfmg.fireclay.tooltip.summary": "Spawns in underground veins located in the overworld",
+  "block.tfmg.fireclay.tooltip.summary": "Spawns in striated layers underground, in the Overworld and the Nether",
   "block.tfmg.fireproof_brick_reinforcement": "Fireproof Brick Reinforcement",
   "block.tfmg.fireproof_bricks": "Fireproof Bricks",
   "block.tfmg.fireproof_chemical_vat": "Fireproof Chemical Vat",
