@@ -4,6 +4,18 @@ All notable changes to Create: The Factory Must Grow are documented here.
 
 ---
 
+## [1.3.2] - 2026-12-07
+
+### Fixed
+
+- **Fireclay tooltip** - It said fireclay spawns in underground veins in the Overworld. It actually comes in striated layers, in the Overworld and in the Nether.
+
+### Correctifs
+
+- **Info-bulle de l'argile refractaire** - Elle disait que l'argile refractaire apparait en veines souterraines dans l'Overworld. Elle vient en fait des couches striees, dans l'Overworld et dans le Nether.
+
+---
+
 ## [1.3.1] - 2026-10-05
 
 Fixes from the first full manual test pass of 1.3.0.
